@@ -7,7 +7,7 @@ from telethon.sessions import StringSession
 from telethon.errors import FloodWaitError
 
 # ================== CONFIG (Hardcoded) ==================
-BOT_TOKEN = "9085661972:AAGEQ5gcZamj7BLqNixT_XIKgpxNdpESNgQ"
+BOT_TOKEN = "9258593268:AAE6mvNXiPo7OcLBPR3PXd7-vV0AAqqTURU"
 API_ID = 38746329
 API_HASH = "dc6d3dd0de462ed07952a64c3253c437"
 SESSION_STRING = "1BVtsOIABu1oqPQBM1wMXDXD-PJJPiHpk3OIJG_laPkAJNP9Tg4LXIvUktelN7Yx2Yl-kyBBJfyOAOzELA26lGXapKbTzeMOK0XmaRJ8FvExn_OTRgfiUhwZmA-dWrtjsIXEgTK9GH56FgrEBxqbG4j1GivYhA-0HwUothgE0e-D0bOv7BRdoWrV-qp-Dsmbjstu0lmvLHQcOyrPNzGPBm8o66g5nXPpksel5DR1rHh-VB4WdYtELewFHMRBynKnZUnxw_3pwmE81mpN1tkNIL4OQVQXS2SfV1vaDykZR5XsFv_1agxeOfUhR7pSuwtmZnwqXLP7jzUEc-JrJ_5S-BpIU666Hyrk="
