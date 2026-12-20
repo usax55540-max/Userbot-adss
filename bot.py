@@ -7,10 +7,10 @@ from telethon.sessions import StringSession
 from telethon.errors import FloodWaitError
 
 # ================== CONFIG (Hardcoded) ==================
-BOT_TOKEN = "9258593268:AAE1TnDXkTT45efLyyY_aMnhnerni7CmlGg"
+BOT_TOKEN = "9007769996:AAFZ4Z2idKJnVmh_LUrahcmZZFl_N85ORfs"
 API_ID = 38746329
 API_HASH = "dc6d3dd0de462ed07952a64c3253c437"
-SESSION_STRING = "1BVtsOIABu2UzYFJ8bb4z2s_DJEN0HYxAOF5QlZaDyK3cSMqU-lc7UloKnSEBLE8Zqic-uykjM-ODW_o2_q9mzbk9oCknbhb4x88ucf61wltNBIU7wVpGEr4tuKJxxL41I_S3mdE1_dK3YTIc91FLkR9MU9wlfkLu8APTK6E9WkKE9pSMTEHu1okZD6-XrSoLH6T_9-naWgUIjQxKx0yFmynj_xDV7CxNFFf6Bqk81ruI3OfK71X6J4ea4eKJPUn5pxlUTCJRIIeIzgGRsdTfZXhzNYjvxNoJPlNHtL79WzlAdKEKl10SxfTFQJ0uRXnIPSbCjuHFXOQJHKS0qFo_2HNwX8sZgKQ="
+SESSION_STRING = "1BVtsOKABu5wPtguhcpbnI-1eAr6wv8OrAyYFMjQ5dlZ3Ib9GRVN8KB0q4sIpLyg6_PLusDWbzyMPXXDUAN5bGxBAAutLnQ_oXiKtNm-ntb_2eZ-qVotbp_Q4N6b-roXElqxnmMynadzmDL2eLR9_5xBbIU0cCbGF-_VAO0fyjM7olCdyQDFtF0ROKKT8o7ueGSP4qFayCKvTE_T-bsdWbv50BdYSdpxPPThjyxxurr6lw7C6nLab_NdiIIS7AW1Gfs7i9AZ3TTgBEA9AX4kDxrJI2sxweWFB7b9ZWNyrB1_v1lxE0RGgWKtR5YEQgBBq6oaa-VDIqXgNLZdKtXCQ2Pa_0H3nis4="
 
 DATA_FILE = "userbot_data.json"
 MIN_GROUP_DELAY = 3          # har group ke beech gap (sec)
